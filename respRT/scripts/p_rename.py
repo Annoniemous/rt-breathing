@@ -1,3 +1,8 @@
+raise SystemExit(
+    "Already applied in January 2026. Running this again would delete data. "
+    "Kept only as a record of the participant renumbering."
+)
+
 from pathlib import Path
 
 # --- CONFIGURATION ---

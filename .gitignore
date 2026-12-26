@@ -1,23 +1,13 @@
-# Old repo histories (respRT's contains participant names): never commit
 _old_git_backup/
 
-# Participant data: stays on this computer
 data/
 participants/*
-!participants/participant_utils.py
 *.csv
 *.tsv
 *.xls
 *.xlsx
 *.numbers
 *.jsonl
-
-# Notebooks whose saved outputs show per-participant data.
-# Clear their outputs, then remove the line to track them.
-respRT/Jupyter/anova.ipynb
-respRT/Jupyter/belt_debugging.ipynb
-respRT/Jupyter/belt_qc_plotting.ipynb
-respRT/Jupyter/master_participant.ipynb
 
 # Python / Jupyter
 __pycache__/
